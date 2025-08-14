@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elara • Tutors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="page-tutors">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Elara Home">
+            <span class="robot-logo" aria-hidden="true"></span>
+            <span class="brand-name">Elara</span>
+        </a>
+        <nav class="site-nav">
+            <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Menu ▾</button>
+            <ul class="dropdown" role="menu">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="progress.html" role="menuitem">Progress</a></li>
+                <li><a href="assessment.html" role="menuitem">Learning Assessment</a></li>
+                <li><a href="login.html" role="menuitem">Login</a></li>
+                <li><a href="tutors.html" role="menuitem">Consult a Learning</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="tutors">
+        <section class="filters card">
+            <div class="filter-row">
+                <select id="filterDepartment">
+                    <option value="all">All Departments</option>
+                    <option value="cs">Computer Science</option>
+                    <option value="math">Mathematics</option>
+                    <option value="phy">Physics</option>
+                    <option value="chem">Chemistry</option>
+                </select>
+                <select id="filterLanguage">
+                    <option value="any">Any Language</option>
+                    <option value="en">English</option>
+                    <option value="ta">Tamil</option>
+                    <option value="hi">Hindi</option>
+                </select>
+                <select id="filterPrice">
+                    <option value="any">Any Price</option>
+                    <option value="free">Free</option>
+                    <option value="paid">Paid</option>
+                </select>
+                <input id="searchTutor" type="search" placeholder="Search tutors..."/>
+            </div>
+        </section>
+
+        <section class="tutor-grid" id="tutorGrid">
+            <!-- Cards injected by JS -->
+        </section>
+
+        <section class="card" style="margin: 0 24px 24px 24px;">
+            <h3>Recommended Tutors for You</h3>
+            <div id="recommendedTutors" class="tutor-grid"></div>
+        </section>
+    </main>
+
+    <div class="booking-modal" id="bookingModal" aria-hidden="true">
+        <div class="booking-dialog">
+            <button class="close" id="closeBooking">×</button>
+            <div class="booking-layout">
+                <aside class="calendar">
+                    <div class="calendar-grid" id="calendarGrid">
+                        <!-- Dates injected by JS (BookMyShow-like layout) -->
+                    </div>
+                    <div class="timeslots" id="timeSlots"></div>
+                </aside>
+                <section class="booking-form">
+                    <h3>Book Learning Class</h3>
+                    <form id="bookingForm">
+                        <label>Name
+                            <input type="text" name="name" required>
+                        </label>
+                        <label>Email
+                            <input type="email" name="email" required>
+                        </label>
+                        <label>Session Mode
+                            <select name="mode">
+                                <option>Video</option>
+                                <option>Chat</option>
+                                <option>Hybrid</option>
+                            </select>
+                        </label>
+                        <label>Special Requests
+                            <textarea name="notes" rows="3" placeholder="Topics to focus on..."></textarea>
+                        </label>
+                        <button class="btn btn-primary btn-full" type="submit">Confirm Booking</button>
+                        <p class="small muted">Adds to Google Calendar automatically.</p>
+                    </form>
+                </section>
+            </div>
+            <div class="booking-confirm" id="bookingConfirm" hidden>
+                <h3>Teaching class confirmed ✅</h3>
+                <p>We’ve sent a confirmation and calendar invite.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Elara</p>
+    </footer>
+    <noscript>
+        <div class="card" style="margin:16px">This site needs JavaScript for the chat tutor. Please enable JavaScript.</div>
+    </noscript>
+    <script src="assets/config.js"></script>
+    <script src="assets/app.js"></script>
+</body>
+</html>
+

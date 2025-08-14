@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elara • Progress</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="page-progress">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Elara Home">
+            <span class="robot-logo" aria-hidden="true"></span>
+            <span class="brand-name">Elara</span>
+        </a>
+        <nav class="site-nav">
+            <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Menu ▾</button>
+            <ul class="dropdown" role="menu">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="progress.html" role="menuitem">Progress</a></li>
+                <li><a href="assessment.html" role="menuitem">Learning Assessment</a></li>
+                <li><a href="login.html" role="menuitem">Login</a></li>
+                <li><a href="tutors.html" role="menuitem">Consult a Learning</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="progress-page">
+        <section class="summary card">
+            <div class="profile">
+                <img class="avatar" src="https://i.pravatar.cc/100?img=1" alt="User avatar"/>
+                <div>
+                    <h1 id="profileName">Learner Name</h1>
+                    <p class="muted"><span id="streak">🔥 0</span> days learning streak • <span id="hours">0</span> hours learned • Level <span id="level">1</span> – Knowledge Explorer</p>
+                </div>
+            </div>
+            <div class="summary-actions">
+                <button class="btn btn-primary" id="downloadPdf">Download Report (PDF)</button>
+                <a class="btn btn-secondary" href="tutors.html">Consult a Learning</a>
+                <button class="btn btn-accent" id="startSmart">Start Smart</button>
+            </div>
+        </section>
+
+        <section class="charts grid">
+            <article class="card">
+                <h3>Topics Completed Over Time</h3>
+                <canvas id="lineChart" height="160"></canvas>
+            </article>
+            <article class="card">
+                <h3>Topic Mastery</h3>
+                <canvas id="pieChart" height="160"></canvas>
+            </article>
+            <article class="card">
+                <h3>Subject Progress Rings</h3>
+                <div class="rings" id="rings"></div>
+            </article>
+        </section>
+
+        <section class="topics card">
+            <h3>Topic-wise Breakdown</h3>
+            <div class="topic-grid" id="topicGrid"></div>
+        </section>
+
+        <section class="badges card">
+            <h3>Badges & Achievements</h3>
+            <div class="badge-grid" id="badgeGrid"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Elara</p>
+    </footer>
+    <noscript>
+        <div class="card" style="margin:16px">This site needs JavaScript for the chat tutor. Please enable JavaScript.</div>
+    </noscript>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="assets/config.js"></script>
+    <script src="assets/app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elara • Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="page-login">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Elara Home">
+            <span class="robot-logo" aria-hidden="true"></span>
+            <span class="brand-name">Elara</span>
+        </a>
+        <nav class="site-nav">
+            <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Menu ▾</button>
+            <ul class="dropdown" role="menu">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="progress.html" role="menuitem">Progress</a></li>
+                <li><a href="assessment.html" role="menuitem">Learning Assessment</a></li>
+                <li><a href="login.html" role="menuitem">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="login-hero">
+        <section class="login-card">
+            <div class="mascot" aria-hidden="true"></div>
+            <h1>Welcome back, learner! <span>🚀</span></h1>
+            <p class="muted">Hi, I’m your AI tutor. Let’s pick up where we left off.</p>
+            <form class="form" id="loginForm">
+                <label>Student ID
+                    <input type="text" name="studentId" placeholder="eg. STU123456" required>
+                </label>
+                <label>Email
+                    <input type="email" name="email" placeholder="you@example.com" required>
+                </label>
+                <label>Password
+                    <div class="password-field">
+                        <input type="password" name="password" id="password" placeholder="••••••••" required>
+                        <button type="button" class="show-pass" aria-label="Show password">Show</button>
+                    </div>
+                </label>
+                <label class="remember">
+                    <input type="checkbox" name="remember"> Remember me
+                </label>
+                <button class="btn btn-primary btn-full" type="submit">Login</button>
+                <div class="oauth-row">
+                    <button class="btn btn-ghost" type="button" data-oauth="google">Login with Google</button>
+                    <button class="btn btn-ghost" type="button" data-oauth="microsoft">Login with Microsoft</button>
+                    <button class="btn btn-ghost" type="button" data-oauth="facebook">Login with Facebook</button>
+                </div>
+                <div class="links-row">
+                    <a href="#" class="link">Forgot Password?</a>
+                    <a href="#" class="link">Don’t have an account? Sign up</a>
+                </div>
+            </form>
+            <blockquote class="quote" id="loginQuote">"Learning never exhausts the mind." – Leonardo da Vinci</blockquote>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Elara</p>
+    </footer>
+    <noscript>
+        <div class="card" style="margin:16px">This site needs JavaScript for the chat tutor. Please enable JavaScript.</div>
+    </noscript>
+    <script src="assets/config.js"></script>
+    <script src="assets/app.js"></script>
+</body>
+</html>
+

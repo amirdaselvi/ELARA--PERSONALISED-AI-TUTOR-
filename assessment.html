@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elara • Learning Assessment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="page-assessment">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Elara Home">
+            <span class="robot-logo" aria-hidden="true"></span>
+            <span class="brand-name">Elara</span>
+        </a>
+        <nav class="site-nav">
+            <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">Menu ▾</button>
+            <ul class="dropdown" role="menu">
+                <li><a href="index.html" role="menuitem">Home</a></li>
+                <li><a href="progress.html" role="menuitem">Progress</a></li>
+                <li><a href="assessment.html" role="menuitem">Learning Assessment</a></li>
+                <li><a href="login.html" role="menuitem">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="assessment">
+        <section class="intro card">
+            <h1>Test your knowledge and see what’s next for you!</h1>
+            <p>Select difficulty or let Elara adapt in real time.</p>
+            <div class="difficulty">
+                <button class="chip" data-level="beginner">Beginner 🟢</button>
+                <button class="chip" data-level="intermediate">Intermediate 🟡</button>
+                <button class="chip" data-level="advanced">Advanced 🔴</button>
+                <button class="chip active" data-level="adaptive">Adaptive ✨</button>
+            </div>
+        </section>
+
+        <section class="quiz card">
+            <div class="quiz-header">
+                <h2 id="quizTitle">Quick Start Quiz</h2>
+                <div class="timer" id="quizTimer">01:00</div>
+            </div>
+            <div class="quiz-body" id="quizBody">
+                <!-- Questions will be injected by JS -->
+            </div>
+            <div class="quiz-actions">
+                <button class="btn btn-ghost" id="prevQuestion">Previous</button>
+                <button class="btn btn-primary" id="nextQuestion">Next</button>
+            </div>
+        </section>
+
+        <section class="history card">
+            <h3>Past Assessments</h3>
+            <table class="table">
+                <thead>
+                    <tr><th>Test</th><th>Date</th><th>Score</th><th>Improvement</th></tr>
+                </thead>
+                <tbody id="historyBody">
+                    <!-- Filled by JS -->
+                </tbody>
+            </table>
+        </section>
+
+        <aside class="chatbot" id="chatbot">
+            <div class="chat-header">Elara Assistant</div>
+            <div class="chat-messages" id="chatMessages"></div>
+            <div class="chat-input">
+                <input type="text" id="chatInput" placeholder="Ask Elara anything..." />
+                <button class="btn btn-primary" id="chatSend">Ask</button>
+            </div>
+        </aside>
+
+        <button class="floating-btn" id="analyzeBtn">Analyze</button>
+        <button class="floating-btn" style="bottom: 340px" id="challengeBtn">Challenge Mode</button>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Elara</p>
+    </footer>
+    <noscript>
+        <div class="card" style="margin:16px">This site needs JavaScript for the chat tutor. Please enable JavaScript.</div>
+    </noscript>
+    <script src="assets/config.js"></script>
+    <script src="assets/app.js"></script>
+</body>
+</html>
+
